@@ -1,0 +1,284 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DEVIL CRICKET</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    min-height: 100vh;
+    min-height: 100dvh;
+    background:
+        radial-gradient(circle at top left, #24100e, transparent 40%),
+        radial-gradient(circle at bottom right, #003c35, transparent 45%),
+        #020510;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    color: white;
+    padding: 12px;
+}
+
+.card {
+    width: 100%;
+    max-width: 390px;
+    background: rgba(2, 17, 29, 0.96);
+    border: 1px solid #00bfff;
+    border-radius: 28px;
+    padding: 20px 18px;
+    text-align: center;
+    box-shadow: 0 0 25px rgba(0, 210, 255, 0.16);
+}
+
+.profile {
+    width: 115px;
+    height: 115px;
+    margin: 0 auto 17px;
+    border-radius: 50%;
+    border: 4px solid #00dfff;
+    padding: 4px;
+    box-shadow: 0 0 18px #00dfff;
+}
+
+.profile img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.verified {
+    display: inline-block;
+    color: #00eaff;
+    border: 1px solid #00cfff;
+    border-radius: 30px;
+    padding: 8px 15px;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+h1 {
+    font-size: 27px;
+    font-weight: 800;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+}
+
+.fire {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.description {
+    color: #b8c2d1;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.join {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    padding: 16px 10px;
+    background: linear-gradient(100deg, #00c9f5, #00a9df);
+    color: white;
+    text-decoration: none;
+    font-size: 19px;
+    font-weight: bold;
+    border-radius: 40px;
+    box-shadow: 0 0 20px #00bfff;
+}
+
+.join:active {
+    transform: scale(0.97);
+}
+
+.join span {
+    font-size: 23px;
+}
+
+.hint {
+    color: #8795a7;
+    font-size: 12px;
+    margin-top: 14px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #263747;
+    margin: 19px 0 14px;
+}
+
+.copyright {
+    color: #8491a2;
+    font-size: 11px;
+}
+
+.ads {
+    margin-top: 13px;
+    font-size: 14px;
+}
+
+.ads a {
+    color: #00dfff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* SMALL SCREEN */
+@media (max-height: 700px) {
+    .card {
+        padding: 12px;
+    }
+
+    .profile {
+        width: 80px;
+        height: 80px;
+        margin-bottom: 9px;
+    }
+
+    .verified {
+        margin-bottom: 9px;
+        padding: 6px 12px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    .fire {
+        font-size: 25px;
+        margin-bottom: 6px;
+    }
+
+    .description {
+        font-size: 12px;
+        margin-bottom: 12px;
+    }
+
+    .join {
+        padding: 12px;
+        font-size: 17px;
+    }
+
+    hr {
+        margin: 12px 0;
+    }
+
+    .ads {
+        margin-top: 9px;
+    }
+}
+
+@media (max-height: 500px) {
+    .profile {
+        width: 60px;
+        height: 60px;
+        margin-bottom: 5px;
+    }
+
+    .card {
+        padding: 8px;
+    }
+
+    .verified {
+        font-size: 11px;
+        margin-bottom: 5px;
+    }
+
+    h1 {
+        font-size: 19px;
+    }
+
+    .fire {
+        font-size: 20px;
+        margin-bottom: 3px;
+    }
+
+    .description {
+        margin-bottom: 8px;
+    }
+
+    .hint {
+        margin-top: 7px;
+    }
+
+    hr {
+        margin: 8px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <!-- LOGO -->
+    <div class="profile">
+        <img src="logo.jpg" alt="DEVIL CRICKET">
+    </div>
+
+    <div class="verified">
+        ✓ Official Telegram Channel
+    </div>
+
+    <h1>DEVIL CRICKET</h1>
+
+    <div class="fire">🔥</div>
+
+    <p class="description">
+        Exclusive updates, latest content and amazing
+        updates shared inside our Telegram channel.
+    </p>
+
+    <!-- MAIN TELEGRAM LINK -->
+    <a class="join"
+       href="https://t.me/+FsY6ZAAFAwc2Mzk1"
+       target="_blank"
+       rel="noopener noreferrer">
+        <span>➤</span> Join on Telegram
+    </a>
+
+    <p class="hint">
+        Click above to access the channel
+    </p>
+
+    <hr>
+
+    <p class="copyright">
+        © 2026 DEVIL CRICKET · All Rights Reserved
+    </p>
+
+    <!-- ADS BY -->
+    <p class="ads">
+        Ads By
+        <a href="https://t.me/+4I3Ss-TD1hI5NGE1"
+           target="_blank"
+           rel="noopener noreferrer">
+            @PrinceAds9xz
+        </a>
+    </p>
+
+</div>
+
+</body>
+</html>
